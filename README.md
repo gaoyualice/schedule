@@ -1,6 +1,5 @@
-<<<<<<< HEAD
 # schedule
-这是一款以语音为核心的智能日历工具。
+这是一款以语音为核心的智能日历工具。（https://smart-scheduler-tool.nocode.host）
 =======
 # 环境安装指南
 ## NVM 安装
